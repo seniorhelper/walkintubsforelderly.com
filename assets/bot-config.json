@@ -1,0 +1,275 @@
+{
+ "character": {
+  "name": "Ruthie",
+  "role": "Family caregiver guide",
+  "greeting": "Hi, I'm Ruthie. I'm here for sons, daughters and anyone helping an aging parent with bathing. Tell me what's going on, or pick a question.",
+  "bubble": "Helping a parent with bathing? I'm Ruthie. Ask me.",
+  "colors": {
+   "skin": "#e0b49a",
+   "hair": "#9aa0a8",
+   "outfit": "#5b2a6e",
+   "accent": "#f2c94c"
+  },
+  "hairStyle": "bun",
+  "accessory": "scarf",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#ask",
+ "quickReplies": [
+  "My parent won't bathe",
+  "Bathing aide or bathroom update?",
+  "Bath day is wearing me out",
+  "Walk-in tub or shower?",
+  "How do quotes work?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Walk-in tub or shower?",
+  "How do quotes work?",
+  "Does Medicare help?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "refuses-bathe",
+   "patterns": [
+    "my parent wont bathe",
+    "parent refuses to bathe",
+    "mom refuses to shower",
+    "dad wont take a bath"
+   ],
+   "answer": "You're not alone. Refusing a bath is often about fear of falling, feeling cold, pain or privacy. Our guide on <a href=\"/parent-refuses-to-bathe/\">when a parent refuses to bathe</a> has calm ideas to try.",
+   "followups": [
+    "How do I bring it up?",
+    "Bath day is wearing me out"
+   ]
+  },
+  {
+   "id": "talk-parent",
+   "patterns": [
+    "how do i bring it up",
+    "talk to my parent about the bathroom",
+    "convince my parent",
+    "my parent is stubborn"
+   ],
+   "answer": "Try starting with what your parent wants, like staying in their own home, rather than what worries you. See <a href=\"/talk-to-parent-about-bathroom-safety/\">how to talk to a parent about bathroom changes</a>.",
+   "followups": [
+    "Family checklist",
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "aide-cost",
+   "patterns": [
+    "bathing aide or bathroom update",
+    "cost of a bathing aide",
+    "home care aide cost",
+    "pay someone to help bathe",
+    "how much is a home aide",
+    "home aide cost per hour"
+   ],
+   "answer": "CareScout's 2025 survey puts the national median for an in-home aide at $35 an hour. Our <a href=\"/bathing-aide-cost-vs-bathroom-update/\">aide vs bathroom update comparison</a> has a calculator that uses your own numbers and explains what each one solves.",
+   "followups": [
+    "Ways to pay for it",
+    "Bath day is wearing me out"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "bath-day",
+   "patterns": [
+    "bath day is wearing me out",
+    "caregiver burnout",
+    "bathing my parent is exhausting",
+    "hurting my back bathing my parent"
+   ],
+   "answer": "That's a real signal, not a failure. Our <a href=\"/make-bath-day-easier-for-caregivers/\">bath-day plan for caregivers</a> covers fewer full baths, setting up the room so you never lift, and sharing the work.",
+   "followups": [
+    "Bathing aide or bathroom update?",
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "help-bathe",
+   "patterns": [
+    "how to help my parent bathe",
+    "helping a parent bathe",
+    "bathing with dignity",
+    "privacy when bathing a parent"
+   ],
+   "answer": "Warm the room, keep your parent covered, let them do what they can, and dry them while seated. Read <a href=\"/blog-helping-elderly-parent-bathe-safely/\">helping a parent bathe with dignity</a>.",
+   "followups": [
+    "Bath day is wearing me out",
+    "Walk-in tub features"
+   ]
+  },
+  {
+   "id": "dementia",
+   "patterns": [
+    "parent with dementia",
+    "bathing a parent with alzheimers",
+    "memory loss and bathing",
+    "confused at bath time"
+   ],
+   "answer": "A steady routine, warmth and privacy help a lot, and a parent with dementia should never be left alone in the tub. See <a href=\"/bathing-a-parent-with-dementia/\">how to bathe a parent with dementia</a>.",
+   "followups": [
+    "My parent won't bathe",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "hospital-home",
+   "patterns": [
+    "coming home from the hospital",
+    "after hip surgery",
+    "hospital discharge bathroom",
+    "rehab discharge"
+   ],
+   "answer": "Quick fixes like a shower chair, handheld shower and raised toilet seat often come first, then bigger changes. Our <a href=\"/bathroom-prep-before-parent-comes-home-from-hospital/\">hospital discharge prep guide</a> walks you through it.",
+   "followups": [
+    "Lead time?",
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "long-distance",
+   "patterns": [
+    "i live far away",
+    "long distance caregiving",
+    "parent in another state",
+    "far from my parent"
+   ],
+   "answer": "Lots of families plan from far away. You can get a quote from photos and measure by video call. See <a href=\"/long-distance-caregiving/\">long-distance caregiving</a>.",
+   "followups": [
+    "Send photos?",
+    "Do you install near me?"
+   ]
+  },
+  {
+   "id": "family-checklist",
+   "patterns": [
+    "family checklist",
+    "decide as a family",
+    "siblings disagree",
+    "brothers and sisters"
+   ],
+   "answer": "Our printable <a href=\"/family-decision-checklist/\">family decision checklist</a> keeps everyone on the same page, from the first talk to installation day.",
+   "followups": [
+    "Ways to pay for it",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "risk-check",
+   "patterns": [
+    "fall risk check",
+    "cdc fall questions",
+    "is my parent at risk of falling",
+    "fall check"
+   ],
+   "answer": "Try our <a href=\"/fall-risk-check/\">fall risk check</a>, built on the CDC's 12 questions. It's a conversation starter for the doctor, not a diagnosis.",
+   "followups": [
+    "Warning signs",
+    "Bathroom assessment"
+   ]
+  },
+  {
+   "id": "assessment",
+   "patterns": [
+    "bathroom assessment",
+    "occupational therapist home visit",
+    "home safety evaluation",
+    "ot bathroom check"
+   ],
+   "answer": "An occupational therapist can look at how your parent actually moves in the bathroom. Our <a href=\"/bathroom-safety-assessment/\">bathroom assessment page</a> explains how to get one and includes a walk-through.",
+   "followups": [
+    "Fall risk check",
+    "Does Medicare help?"
+   ]
+  },
+  {
+   "id": "warning-signs",
+   "patterns": [
+    "warning signs",
+    "how do i know it is time",
+    "signs bathing is getting hard",
+    "when to change the bathroom"
+   ],
+   "answer": "Skipped baths, bruises, grabbing the towel bar or long bath times can all be signs. See <a href=\"/signs-bathing-is-unsafe/\">signs bathing is getting harder</a>.",
+   "followups": [
+    "Fall risk check",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "moving-in",
+   "patterns": [
+    "parent moving in with me",
+    "moving mom into our home",
+    "dad moving in with us"
+   ],
+   "answer": "Plan the bathroom early: door width, toilet height, and a shower or tub your parent can use. Read <a href=\"/moving-a-parent-into-your-home-bathroom-changes/\">bathroom changes when a parent moves in</a>.",
+   "followups": [
+    "How do quotes work?",
+    "Lead time?"
+   ]
+  },
+  {
+   "id": "holiday-visit",
+   "patterns": [
+    "holiday visit",
+    "visiting for thanksgiving",
+    "christmas visit with parents",
+    "check the bathroom on a visit"
+   ],
+   "answer": "A visit is a good time to look around quietly. Use our <a href=\"/holiday-visit-bathroom-safety-check/\">holiday visit bathroom check</a>.",
+   "followups": [
+    "Warning signs",
+    "How do I bring it up?"
+   ]
+  },
+  {
+   "id": "paying-site",
+   "patterns": [
+    "ways to pay for it",
+    "help paying for a walk in tub",
+    "split the cost with siblings",
+    "family paying for a tub"
+   ],
+   "answer": "Families often split the cost. Our guide on <a href=\"/paying-for-a-walk-in-tub/\">paying for a parent's walk-in tub</a> covers sibling splits, IRS Publication 502, VA HISA and Medicaid, with sources.",
+   "followups": [
+    "Does Medicare help?",
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "features",
+   "patterns": [
+    "walk in tub features",
+    "what features matter",
+    "features for elderly parents",
+    "door swing seat height"
+   ],
+   "answer": "Compare step-in height, door swing, seat height, grab bars, controls and drain time, plus room for you to help. See <a href=\"/blog-walk-in-tub-features-for-elderly-parents/\">walk-in tub features that matter when you help a parent</a>.",
+   "followups": [
+    "Door types?",
+    "Fill and drain wait?"
+   ]
+  },
+  {
+   "id": "hydrotherapy",
+   "patterns": [
+    "hydrotherapy jets",
+    "are jets worth it",
+    "jetted walk in tub",
+    "whirlpool jets"
+   ],
+   "answer": "Warm water and jets may help some people relax, but they're not a treatment, so ask your parent's doctor. Our page <a href=\"/blog-hydrotherapy-for-elderly/\">are hydrotherapy jets worth it</a> covers the trade-offs.",
+   "followups": [
+    "Ways to pay for it",
+    "Walk-in tub features"
+   ]
+  }
+ ]
+}

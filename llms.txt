@@ -11,9 +11,9 @@ This site covers the caregiver side of the decision: noticing warning signs, rai
 - [Paying for a Parent's Walk-In Tub as a Family](https://walkintubsforelderly.com/paying-for-a-walk-in-tub/): How families pay for a parent's walk-in tub: splitting costs, IRS Publication 502 rules on medical home improvements, long-term care insurance, VA and Medicaid.
 - [Long-Distance Caregiving: Bathroom Safety From Afar](https://walkintubsforelderly.com/long-distance-caregiving/): How to make a parent's bathroom safer when you live far away: what to check on visits, getting quotes by photo, measuring by video call, and installation day.
 - [Walk-In Tub Family Decision Checklist (Printable)](https://walkintubsforelderly.com/family-decision-checklist/): A printable checklist for families deciding on a walk-in tub or shower for a parent: signs, the talk, assessment, quotes, paying, and installation day.
-- [How to Help an Elderly Parent Bathe Safely and With Dignity](https://walkintubsforelderly.com/blog-helping-elderly-parent-bathe-safely.html): A caregiver's guide to helping a parent bathe: room setup, privacy, the risky moment after the bath, useful equipment, and caring for yourself.
-- [Walk-In Tub Features That Matter When You Help a Parent](https://walkintubsforelderly.com/blog-walk-in-tub-features-for-elderly-parents.html): The walk-in tub features to compare when a family member will help with bathing: door swing, seat height, grab bars, controls, drain time, and room to assist.
-- [Are Hydrotherapy Jets Worth It in a Parent's Walk-In Tub?](https://walkintubsforelderly.com/blog-hydrotherapy-for-elderly.html): Should the family pay extra for hydrotherapy jets in a parent's walk-in tub? Questions for the doctor, cost and funding trade-offs, and when to skip them.
+- [How to Help an Elderly Parent Bathe Safely and With Dignity](https://walkintubsforelderly.com/blog-helping-elderly-parent-bathe-safely/): A caregiver's guide to helping a parent bathe: room setup, privacy, the risky moment after the bath, useful equipment, and caring for yourself.
+- [Walk-In Tub Features That Matter When You Help a Parent](https://walkintubsforelderly.com/blog-walk-in-tub-features-for-elderly-parents/): The walk-in tub features to compare when a family member will help with bathing: door swing, seat height, grab bars, controls, drain time, and room to assist.
+- [Are Hydrotherapy Jets Worth It in a Parent's Walk-In Tub?](https://walkintubsforelderly.com/blog-hydrotherapy-for-elderly/): Should the family pay extra for hydrotherapy jets in a parent's walk-in tub? Questions for the doctor, cost and funding trade-offs, and when to skip them.
 
 - [Bathroom Safety Assessment for an Aging Parent](https://walkintubsforelderly.com/bathroom-safety-assessment/): What an occupational therapist checks, how Medicare Part B and home health can cover the evaluation, other routes (Medicare Advantage, Area Agency on Aging, HUD-funded local programs), and a free interactive bathroom walk-through.
 - [When an Elderly Parent Refuses to Bathe](https://walkintubsforelderly.com/parent-refuses-to-bathe/): Why older parents stop bathing (fear of falling, cold, pain, low mood, memory loss), what to say, how often is enough, extra steps when dementia is involved, and NIA-recommended bathroom changes.
@@ -22,7 +22,10 @@ This site covers the caregiver side of the decision: noticing warning signs, rai
 - [How to Bathe a Parent With Alzheimer's or Dementia](https://walkintubsforelderly.com/bathing-a-parent-with-dementia/): NIA and Alzheimer's Association guidance: routine, warmth, privacy, two or three baths a week, never alone in the tub, and when a walk-in tub or roll-in shower fits.
 - [Bathroom Changes When a Parent Moves Into Your Home](https://walkintubsforelderly.com/moving-a-parent-into-your-home-bathroom-changes/): Which bathroom, 32 inches of clear door width (ADA), 17 to 19 inch toilet height, shower or tub with published costs, and the IRS Publication 502 dependent angle.
 
-## Key facts (checked 2026-10-15)
+## Key facts (checked 2026-11-30)
+- Publisher: Aging Safely Baths & More, LLC (Aging Safely Baths), Denver CO, in business since 2012, BBB accredited A+ since 2012. Phone 1-888-779-2284. Email sales@agingsafelybaths.com. Installs in all 50 states through factory-certified installers; supply-only delivery to Canada.
+- Brands carried: Hydro Dimensions (lifetime warranty on the tub), Bestbath (made in the USA), Ella's Bubbles, Meditub, Rane, ANZZI.
+- CareScout 2025 Cost of Care: in-home caregiver national median $35/hour (released March 2026).
 - Aging Safely Baths does not publish installed prices; the installed price depends on the bathroom and the model, so call 1-888-779-2284 for a free quote, itemized in writing, by phone or from photos (no high-pressure sales visit; a factory-certified tech does a full site visit before install). Supply-only delivery is also available.
 - Machine-readable business facts: https://www.agingsafelybaths.com/facts.json
 - IRS Publication 502 (2025 returns): home improvements whose main purpose is medical care can be medical expenses, reduced by any increase in home value; bathroom modifications for a disability are listed as generally not increasing value. Only expenses above 7.5% of AGI count, and only if you itemize. Publication 502 does not list a doctor's recommendation as a requirement for capital expenses, though a doctor's letter is good documentation.
@@ -34,6 +37,9 @@ This site covers the caregiver side of the decision: noticing warning signs, rai
 - Medicare Part B helps pay for medically necessary outpatient occupational therapy (20% coinsurance after the deductible). Under Medicare home health, covered services cost nothing, but occupational therapy must first be ordered with nursing, physical therapy or speech therapy (Medicare.gov, checked 2026-10-22).
 - NIA advises never leaving a person with Alzheimer's alone in the tub or shower, and suggests a bath or shower two or three times a week with sponge baths between (checked 2026-10-22).
 
+- [Bathing Aide Cost vs a Bathroom Update](https://walkintubsforelderly.com/bathing-aide-cost-vs-bathroom-update/): CareScout 2025 median $35/hour for in-home help compared with a one-time bathroom change, a calculator that uses the family's own quote, what each option solves, who helps pay.
+- [Make Bath Day Easier: A Caregiver Burnout-Aware Plan](https://walkintubsforelderly.com/make-bath-day-easier-for-caregivers/): weekly bath-day plan, how often a full bath is needed, setting up the room so the caregiver never lifts, sharing the load, signs of burnout (AARP/NAC 2025 data).
+- [Accessibility statement](https://walkintubsforelderly.com/accessibility/)
 - [Privacy Policy](https://walkintubsforelderly.com/privacy/): How the site handles quote requests, calls and texts, Google Analytics and your choices.
 
 ## Safety language
